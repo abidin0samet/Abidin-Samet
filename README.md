@@ -2,6 +2,8 @@
 
 Bu proje, siber güvenlik ve bulut bilişim güvenliği alanında uzmanlaşmış bir profesyonel için tasarlanmış modern ve responsive bir web sitesidir.
 
+<!-- Last updated: 2024 -->
+
 ## 🚀 Özellikler
 
 - **Modern Tasarım**: Resminizdeki renk paletini kullanarak (siyah, beyaz, kırmızı, mavi) tasarlanmış
