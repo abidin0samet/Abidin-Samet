@@ -2,7 +2,7 @@
 
 Bu proje, siber güvenlik ve bulut bilişim güvenliği alanında uzmanlaşmış bir profesyonel için tasarlanmış modern ve responsive bir web sitesidir.
 
-<!-- Last updated: 2024 -->
+<!-- Last updated: 2025-01-01 -->
 
 ## 🚀 Özellikler
 
